@@ -2,7 +2,7 @@
 
 Status: source only. It has not been compiled against Minecraft and not run in game.
 
-Build (JDK 21, Gradle 9.9.4 or the version Loom asks for):
+Build (JDK 25, Gradle 9.9.4; the mod itself targets Java 21):
 
     gradle build
 

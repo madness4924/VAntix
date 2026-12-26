@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "vantix",
+  "version": "${version}",
+  "name": "VAntix",
+  "description": "Singleplayer visuals, HUD, mob ESP and mob aura.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.vantix.VantixClient"] },
+  "mixins": ["vantix.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
